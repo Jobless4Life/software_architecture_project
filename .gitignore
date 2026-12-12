@@ -1,0 +1,15 @@
+# Build output
+target/
+dist/
+node_modules/
+
+# Runtime data
+candidate-service/uploads/
+docs/evidence/qas07-results.json
+
+# Local settings
+.env
+.idea/
+*.iml
+.vscode/
+.DS_Store
