@@ -1,0 +1,1024 @@
+{
+  "info": {
+    "name": "Recruitment Platform",
+    "description": "Local APIs: auth :8081, candidates :8082, applications :8083.\n\nSetup:\n1. Import this collection and Local.postman_environment.json\n2. Select environment Local\n3. Run Auth → Login (HR) — saves access_token and refresh_token. Use Auth → Refresh Token if the access token expires. Use Auth → Logout to revoke the refresh token.\n\nDemo logins (password password123):\n- hr@company.com\n- admin@company.com\n- interviewer@company.com\n- ldap.hr@company.com\n\nEnvironment already has seeded Alice / Java Engineer / application IDs. Create requests use new emails/titles so they do not conflict with seed data.\n\nCV samples (PDF): samples/cv/Alice_Smith_CV.pdf, Bob_Jones_CV.pdf.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{access_token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "item": [
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "Login (HR)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "    const json = pm.response.json();",
+                  "    const token = json.accessToken || json.token;",
+                  "    if (token) {",
+                  "        pm.environment.set('access_token', token);",
+                  "    } else {",
+                  "        pm.environment.unset('access_token');",
+                  "    }",
+                  "    if (json.refreshToken) {",
+                  "        pm.environment.set('refresh_token', json.refreshToken);",
+                  "    } else {",
+                  "        pm.environment.unset('refresh_token');",
+                  "    }",
+                  "} else {",
+                  "    pm.environment.unset('access_token');",
+                  "    pm.environment.unset('refresh_token');",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"hr@company.com\",\n  \"password\": \"password123\"\n}"
+            },
+            "url": "{{auth_base_url}}/api/auth/login",
+            "description": "Default demo login. Saves access_token."
+          }
+        },
+        {
+          "name": "Login (Admin)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "    const json = pm.response.json();",
+                  "    const token = json.accessToken || json.token;",
+                  "    if (token) {",
+                  "        pm.environment.set('access_token', token);",
+                  "    } else {",
+                  "        pm.environment.unset('access_token');",
+                  "    }",
+                  "    if (json.refreshToken) {",
+                  "        pm.environment.set('refresh_token', json.refreshToken);",
+                  "    } else {",
+                  "        pm.environment.unset('refresh_token');",
+                  "    }",
+                  "} else {",
+                  "    pm.environment.unset('access_token');",
+                  "    pm.environment.unset('refresh_token');",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"admin@company.com\",\n  \"password\": \"password123\"\n}"
+            },
+            "url": "{{auth_base_url}}/api/auth/login",
+            "description": "Needed for register endpoints."
+          }
+        },
+        {
+          "name": "Login (Interviewer)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "    const json = pm.response.json();",
+                  "    const token = json.accessToken || json.token;",
+                  "    if (token) {",
+                  "        pm.environment.set('access_token', token);",
+                  "    } else {",
+                  "        pm.environment.unset('access_token');",
+                  "    }",
+                  "    if (json.refreshToken) {",
+                  "        pm.environment.set('refresh_token', json.refreshToken);",
+                  "    } else {",
+                  "        pm.environment.unset('refresh_token');",
+                  "    }",
+                  "} else {",
+                  "    pm.environment.unset('access_token');",
+                  "    pm.environment.unset('refresh_token');",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"interviewer@company.com\",\n  \"password\": \"password123\"\n}"
+            },
+            "url": "{{auth_base_url}}/api/auth/login",
+            "description": "Use before My Assignments / Create Evaluation. interviewer_user_id is already in the Local env."
+          }
+        },
+        {
+          "name": "Login (LDAP HR)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "    const json = pm.response.json();",
+                  "    const token = json.accessToken || json.token;",
+                  "    if (token) {",
+                  "        pm.environment.set('access_token', token);",
+                  "    } else {",
+                  "        pm.environment.unset('access_token');",
+                  "    }",
+                  "    if (json.refreshToken) {",
+                  "        pm.environment.set('refresh_token', json.refreshToken);",
+                  "    } else {",
+                  "        pm.environment.unset('refresh_token');",
+                  "    }",
+                  "} else {",
+                  "    pm.environment.unset('access_token');",
+                  "    pm.environment.unset('refresh_token');",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"ldap.hr@company.com\",\n  \"password\": \"password123\"\n}"
+            },
+            "url": "{{auth_base_url}}/api/auth/login",
+            "description": "Requires OpenLDAP container on port 1389."
+          }
+        },
+        {
+          "name": "Refresh Token",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "    const json = pm.response.json();",
+                  "    const token = json.accessToken || json.token;",
+                  "    if (token) {",
+                  "        pm.environment.set('access_token', token);",
+                  "    }",
+                  "    if (json.refreshToken) {",
+                  "        pm.environment.set('refresh_token', json.refreshToken);",
+                  "    }",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"refreshToken\": \"{{refresh_token}}\"\n}"
+            },
+            "url": "{{auth_base_url}}/api/auth/refresh",
+            "description": "Uses the refresh token from login. Returns a new access token (15 minutes) and a new refresh token."
+          }
+        },
+        {
+          "name": "Logout",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 204) {",
+                  "    pm.environment.unset('access_token');",
+                  "    pm.environment.unset('refresh_token');",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"refreshToken\": \"{{refresh_token}}\"\n}"
+            },
+            "url": "{{auth_base_url}}/api/auth/logout",
+            "description": "Revokes the refresh token server-side. Client should discard access_token too (204 No Content)."
+          }
+        },
+        {
+          "name": "Get Current User",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "    const json = pm.response.json();",
+                  "    if (json.id && json.role === 'INTERVIEWER') {",
+                  "        pm.environment.set('interviewer_user_id', json.id);",
+                  "    }",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "url": "{{auth_base_url}}/api/auth/me"
+          }
+        },
+        {
+          "name": "List Users",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "url": {
+              "raw": "{{auth_base_url}}/api/auth/users?role=INTERVIEWER",
+              "host": ["{{auth_base_url}}"],
+              "path": ["api", "auth", "users"],
+              "query": [
+                { "key": "role", "value": "INTERVIEWER", "description": "Optional. ADMIN | HR | INTERVIEWER" }
+              ]
+            },
+            "description": "HR/ADMIN only. Use for interviewer pickers."
+          }
+        },
+        {
+          "name": "Get User By ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "url": "{{auth_base_url}}/api/auth/users/{{interviewer_user_id}}",
+            "description": "HR/ADMIN only."
+          }
+        },
+        {
+          "name": "Update User Role/Status",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"role\": \"INTERVIEWER\",\n  \"accountStatus\": \"ACTIVE\"\n}"
+            },
+            "url": "{{auth_base_url}}/api/auth/users/{{interviewer_user_id}}",
+            "description": "ADMIN only. Role HR|INTERVIEWER. Cannot edit self or ADMIN accounts."
+          }
+        },
+        {
+          "name": "Register HR",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"new.hr@company.com\",\n  \"password\": \"password123\",\n  \"firstName\": \"Nina\",\n  \"lastName\": \"Recruiter\"\n}"
+            },
+            "url": "{{auth_base_url}}/api/auth/register/hr",
+            "description": "ADMIN only. Login (Admin) first."
+          }
+        },
+        {
+          "name": "Register Interviewer",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"new.interviewer@company.com\",\n  \"password\": \"password123\",\n  \"firstName\": \"Omar\",\n  \"lastName\": \"Interviewer\"\n}"
+            },
+            "url": "{{auth_base_url}}/api/auth/register/interviewer",
+            "description": "ADMIN only. Login (Admin) first."
+          }
+        },
+        {
+          "name": "Register LDAP HR",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"ldap.new.hr@company.com\",\n  \"password\": \"password123\",\n  \"firstName\": \"Lara\",\n  \"lastName\": \"LDAP\"\n}"
+            },
+            "url": "{{auth_base_url}}/api/auth/register/ldap/hr",
+            "description": "ADMIN only. Creates LDAP + auth_db user."
+          }
+        },
+        {
+          "name": "Register LDAP Interviewer",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"ldap.new.interviewer@company.com\",\n  \"password\": \"password123\",\n  \"firstName\": \"Sam\",\n  \"lastName\": \"LDAP\"\n}"
+            },
+            "url": "{{auth_base_url}}/api/auth/register/ldap/interviewer",
+            "description": "ADMIN only. Creates LDAP + auth_db user."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Candidates",
+      "item": [
+        {
+          "name": "Create Candidate",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 201) {",
+                  "    const json = pm.response.json();",
+                  "    if (json.id) {",
+                  "        pm.environment.set('candidate_id', json.id);",
+                  "    }",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"firstName\": \"Carol\",\n  \"lastName\": \"Nguyen\",\n  \"email\": \"carol@example.com\",\n  \"phone\": \"+15559876543\",\n  \"tags\": [\"java\", \"kafka\"]\n}"
+            },
+            "url": "{{candidate_base_url}}/api/candidates",
+            "description": "Uses carol@example.com so it does not conflict with seeded Alice/Bob."
+          }
+        },
+        {
+          "name": "List Candidates",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "    const json = pm.response.json();",
+                  "    const items = json.items || json;",
+                  "    if (Array.isArray(items) && items.length > 0 && items[0].id) {",
+                  "        pm.environment.set('candidate_id', items[0].id);",
+                  "    }",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "url": {
+              "raw": "{{candidate_base_url}}/api/candidates?tags=java&tags=spring",
+              "host": ["{{candidate_base_url}}"],
+              "path": ["api", "candidates"],
+              "query": [
+                { "key": "tags", "value": "java", "description": "Optional. Repeat for AND (must have all). Singular `tag` still works." },
+                { "key": "tags", "value": "spring", "description": "Second tag (AND)." }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Candidate",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "url": "{{candidate_base_url}}/api/candidates/{{candidate_id}}"
+          }
+        },
+        {
+          "name": "Update Candidate",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"phone\": \"+1234567890\",\n  \"talentStatus\": \"IN_POOL\",\n  \"tags\": [\"java\", \"senior\"]\n}"
+            },
+            "url": "{{candidate_base_url}}/api/candidates/{{candidate_id}}"
+          }
+        },
+        {
+          "name": "Delete Candidate",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "url": "{{candidate_base_url}}/api/candidates/{{candidate_id}}",
+            "description": "Soft delete. Returns 204. Prefer deleting Carol, not seeded Alice, if you still need demo hiring data."
+          }
+        },
+        {
+          "name": "Upload CV",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 201) {",
+                  "    const json = pm.response.json();",
+                  "    const docId = json.document && json.document.id;",
+                  "    if (docId) {",
+                  "        pm.environment.set('document_id', docId);",
+                  "    }",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "file",
+                  "type": "file",
+                  "src": [],
+                  "description": "Attach samples/cv/Alice_Smith_CV.pdf (or Bob_Jones_CV.pdf)"
+                }
+              ]
+            },
+            "url": "{{candidate_base_url}}/api/candidates/{{candidate_id}}/cv",
+            "description": "form-data field name: file. Saves document_id for Download Document."
+          }
+        },
+        {
+          "name": "Download Document",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "*/*" }
+            ],
+            "url": "{{candidate_base_url}}/api/candidates/{{candidate_id}}/documents/{{document_id}}",
+            "description": "Returns the CV file bytes (PDF/TXT open inline in Postman’s preview when possible). Run Upload CV first so document_id is set, or paste a document id from Get Candidate → documents[].id."
+          }
+        },
+        {
+          "name": "Delete Document",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "url": "{{candidate_base_url}}/api/candidates/{{candidate_id}}/documents/{{document_id}}",
+            "description": "HR/ADMIN only. Removes the document row and stored file."
+          }
+        },
+        {
+          "name": "Bulk Upload CVs",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "files",
+                  "type": "file",
+                  "src": [],
+                  "description": "Attach samples/cv/Alice_Smith_CV.pdf"
+                },
+                {
+                  "key": "files",
+                  "type": "file",
+                  "src": [],
+                  "description": "Optional second file: samples/cv/Bob_Jones_CV.pdf"
+                }
+              ]
+            },
+            "url": "{{candidate_base_url}}/api/candidates/cv/bulk",
+            "description": "Multipart form-data, field name files (repeatable)."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Jobs",
+      "item": [
+        {
+          "name": "Create Job",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 201) {",
+                  "    const json = pm.response.json();",
+                  "    if (json.id) {",
+                  "        pm.environment.set('job_id', json.id);",
+                  "    }",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Backend Developer\",\n  \"department\": \"Engineering\",\n  \"location\": \"Amman\",\n  \"description\": \"APIs and integrations\",\n  \"employmentType\": \"FULL_TIME\",\n  \"tags\": [\"java\", \"spring\", \"mysql\"]\n}"
+            },
+            "url": "{{application_base_url}}/api/jobs",
+            "description": "Creates a new draft job. Seeded job is already Java Engineer (PUBLISHED)."
+          }
+        },
+        {
+          "name": "List Jobs",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "    const json = pm.response.json();",
+                  "    const items = json.items || [];",
+                  "    if (items.length > 0 && items[0].id) {",
+                  "        pm.environment.set('job_id', items[0].id);",
+                  "    }",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "url": {
+              "raw": "{{application_base_url}}/api/jobs?status=PUBLISHED&tag=java",
+              "host": ["{{application_base_url}}"],
+              "path": ["api", "jobs"],
+              "query": [
+                { "key": "status", "value": "PUBLISHED", "description": "Optional. DRAFT, PUBLISHED, CLOSED" },
+                { "key": "tag", "value": "java", "description": "Optional skill tag filter" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Job",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "url": "{{application_base_url}}/api/jobs/{{job_id}}"
+          }
+        },
+        {
+          "name": "Update Job",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"location\": \"Amman\",\n  \"description\": \"Updated job description\",\n  \"tags\": [\"java\", \"spring\", \"kafka\"]\n}"
+            },
+            "url": "{{application_base_url}}/api/jobs/{{job_id}}"
+          }
+        },
+        {
+          "name": "Publish Job",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "url": "{{application_base_url}}/api/jobs/{{job_id}}/publish",
+            "description": "Needed after Create Job before creating applications."
+          }
+        },
+        {
+          "name": "Delete Job",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "url": "{{application_base_url}}/api/jobs/{{job_id}}",
+            "description": "409 if applications exist."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Applications",
+      "item": [
+        {
+          "name": "Create Application",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 201) {",
+                  "    const json = pm.response.json();",
+                  "    if (json.id) {",
+                  "        pm.environment.set('application_id', json.id);",
+                  "    }",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"jobId\": \"{{job_id}}\",\n  \"candidateId\": \"{{candidate_id}}\"\n}"
+            },
+            "url": "{{application_base_url}}/api/applications",
+            "description": "Alice is already applied to the seeded Java Engineer job. For a new application: List Jobs / Create+Publish Job, set candidate_id to Bob (20000000-0000-4000-8000-000000000002) or Carol."
+          }
+        },
+        {
+          "name": "List Applications",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "    const json = pm.response.json();",
+                  "    const items = json.items || [];",
+                  "    if (items.length > 0 && items[0].id) {",
+                  "        pm.environment.set('application_id', items[0].id);",
+                  "    }",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "url": {
+              "raw": "{{application_base_url}}/api/applications?jobId={{job_id}}&stage=INTERVIEW",
+              "host": ["{{application_base_url}}"],
+              "path": ["api", "applications"],
+              "query": [
+                { "key": "jobId", "value": "{{job_id}}", "description": "Optional" },
+                { "key": "candidateId", "value": "{{candidate_id}}", "disabled": true },
+                { "key": "stage", "value": "INTERVIEW", "description": "Optional: APPLIED, SCREENING, INTERVIEW, OFFER, HIRED, DISQUALIFIED" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Application",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "url": "{{application_base_url}}/api/applications/{{application_id}}"
+          }
+        },
+        {
+          "name": "Change Stage",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"toStage\": \"SCREENING\",\n  \"note\": \"Moved to screening\"\n}"
+            },
+            "url": "{{application_base_url}}/api/applications/{{application_id}}/stage-changes",
+            "description": "Seeded Alice application is already at INTERVIEW. Adjust toStage as needed."
+          }
+        },
+        {
+          "name": "List Stage Changes",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "url": "{{application_base_url}}/api/applications/{{application_id}}/stage-changes"
+          }
+        },
+        {
+          "name": "Assign Interviewer",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 201) {",
+                  "    const json = pm.response.json();",
+                  "    if (json.id) {",
+                  "        pm.environment.set('assignment_id', json.id);",
+                  "    }",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"userId\": \"{{interviewer_user_id}}\",\n  \"assignmentRole\": \"INTERVIEWER\"\n}"
+            },
+            "url": "{{application_base_url}}/api/applications/{{application_id}}/assignments",
+            "description": "Seeded Alice application is already assigned to interviewer@company.com. 409 if you assign the same user again."
+          }
+        },
+        {
+          "name": "List Assignments",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "    const json = pm.response.json();",
+                  "    const items = json.items || [];",
+                  "    if (items.length > 0 && items[0].id) {",
+                  "        pm.environment.set('assignment_id', items[0].id);",
+                  "    }",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "url": "{{application_base_url}}/api/applications/{{application_id}}/assignments"
+          }
+        },
+        {
+          "name": "My Assignments",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "    const json = pm.response.json();",
+                  "    const items = json.items || [];",
+                  "    if (items.length > 0) {",
+                  "        if (items[0].id) pm.environment.set('assignment_id', items[0].id);",
+                  "        if (items[0].applicationId) pm.environment.set('application_id', items[0].applicationId);",
+                  "    }",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "url": "{{application_base_url}}/api/assignments",
+            "description": "INTERVIEWER only. Login (Interviewer) first."
+          }
+        },
+        {
+          "name": "Create Evaluation",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 201) {",
+                  "    const json = pm.response.json();",
+                  "    if (json.id) {",
+                  "        pm.environment.set('evaluation_id', json.id);",
+                  "    }",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"score\": 4,\n  \"feedback\": \"Strong Java skills\"\n}"
+            },
+            "url": "{{application_base_url}}/api/applications/{{application_id}}/evaluations",
+            "description": "INTERVIEWER only. Must be assigned to this application. Login (Interviewer) first."
+          }
+        },
+        {
+          "name": "List Evaluations",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "    const json = pm.response.json();",
+                  "    const items = json.items || [];",
+                  "    if (items.length > 0 && items[0].id) {",
+                  "        pm.environment.set('evaluation_id', items[0].id);",
+                  "    }",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "url": "{{application_base_url}}/api/applications/{{application_id}}/evaluations"
+          }
+        },
+        {
+          "name": "Delete Evaluation",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "url": "{{application_base_url}}/api/applications/{{application_id}}/evaluations/{{evaluation_id}}",
+            "description": "Set evaluation_id via Create Evaluation or List Evaluations."
+          }
+        },
+        {
+          "name": "Delete Assignment",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "url": "{{application_base_url}}/api/applications/{{application_id}}/assignments/{{assignment_id}}",
+            "description": "Set assignment_id via List Assignments."
+          }
+        },
+        {
+          "name": "Delete Application",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "url": "{{application_base_url}}/api/applications/{{application_id}}",
+            "description": "Removes application and related stage events, assignments, evaluations."
+          }
+        },
+        {
+          "name": "Change Stage to HIRED",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Accept", "value": "application/json;version={{api_version}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"toStage\": \"HIRED\",\n  \"note\": \"Offer accepted\"\n}"
+            },
+            "url": "{{application_base_url}}/api/applications/{{application_id}}/stage-changes",
+            "description": "Also sets candidate talentStatus to HIRED in candidate-service."
+          }
+        }
+      ]
+    }
+  ]
+}

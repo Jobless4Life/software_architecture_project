@@ -1,0 +1,95 @@
+# Whole prototype in one command (ADR-010):
+#
+#     docker compose up --build
+#
+# Starts the three MySQL databases, OpenLDAP, auth-service, candidate-service,
+# application-service and the web client. Open http://localhost:5173.
+#
+# Every container has a health check and "restart: unless-stopped", so a crashed
+# service or database is restarted by Docker (QAS-07). The JWT secret comes from
+# JWT_SECRET (default below, override it in a .env file; see .env.example) and is the same for all three services (ADR-003).
+#
+# Running a service from IntelliJ instead? Stop this stack first (docker compose down).
+# Each service folder keeps its own compose.yaml with only its database, which
+# Spring Boot starts when you run the service from the IDE.
+
+name: recruitment-platform
+
+include:
+  - auth-service/compose.yaml
+  - candidate-service/compose.yaml
+  - application-service/compose.yaml
+
+x-service-defaults: &service-defaults
+  restart: unless-stopped
+  init: true
+
+services:
+  auth-service:
+    <<: *service-defaults
+    build: ./auth-service
+    image: recruitment/auth-service:m3
+    container_name: recruitment-auth-service
+    ports:
+      - "8081:8081"
+    environment:
+      DB_URL: jdbc:mysql://auth-db:3306/auth_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true
+      LDAP_URL: ldap://openldap:1389
+      JWT_SECRET: ${JWT_SECRET:-change-this-to-a-long-random-secret-key-for-production}
+      SPRING_DOCKER_COMPOSE_ENABLED: "false"
+    depends_on:
+      auth-db:
+        condition: service_healthy
+      openldap:
+        condition: service_healthy
+
+  candidate-service:
+    <<: *service-defaults
+    build: ./candidate-service
+    image: recruitment/candidate-service:m3
+    container_name: recruitment-candidate-service
+    ports:
+      - "8082:8082"
+    environment:
+      DB_URL: jdbc:mysql://candidate-db:3306/candidate_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true
+      APPLICATION_SERVICE_URL: http://application-service:8083
+      CV_UPLOAD_DIR: /app/uploads
+      JWT_SECRET: ${JWT_SECRET:-change-this-to-a-long-random-secret-key-for-production}
+      SPRING_DOCKER_COMPOSE_ENABLED: "false"
+    volumes:
+      - cv_uploads:/app/uploads
+    depends_on:
+      candidate-db:
+        condition: service_healthy
+
+  application-service:
+    <<: *service-defaults
+    build: ./application-service
+    image: recruitment/application-service:m3
+    container_name: recruitment-application-service
+    ports:
+      - "8083:8083"
+    environment:
+      DB_URL: jdbc:mysql://application-db:3306/application_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true
+      AUTH_SERVICE_URL: http://auth-service:8081
+      CANDIDATE_SERVICE_URL: http://candidate-service:8082
+      JWT_SECRET: ${JWT_SECRET:-change-this-to-a-long-random-secret-key-for-production}
+      SPRING_DOCKER_COMPOSE_ENABLED: "false"
+    depends_on:
+      application-db:
+        condition: service_healthy
+
+  frontend:
+    restart: unless-stopped
+    build: ./frontend
+    image: recruitment/frontend:m3
+    container_name: recruitment-frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      - auth-service
+      - candidate-service
+      - application-service
+
+volumes:
+  cv_uploads:

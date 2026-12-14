@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="850" viewBox="0 0 1240 850"><rect width="100%" height="100%" fill="white"/><defs><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#5A6570"/></marker>
+<marker id="arrs" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M10,0 L0,4 L10,8 z" fill="#5A6570"/></marker></defs><polygon points="20,30 30,20 1220,20 1210,30" fill="#8892A0" opacity="0.25"/>
+<polygon points="1210,30 1220,20 1220,820 1210,830" fill="#8892A0" opacity="0.4"/>
+<rect x="20" y="30" width="1190" height="800" rx="0" fill="#F7F8FA" stroke="#8892A0" stroke-width="1.2"/>
+<text x="34" y="48" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">«device»</text>
+<text x="34" y="66" font-size="14" font-weight="bold" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Developer workstation (Windows, Docker Desktop) or any Docker host</text>
+<polygon points="60,90 68,82 308,82 300,90" fill="#2E7D6B" opacity="0.25"/>
+<polygon points="300,90 308,82 308,172 300,180" fill="#2E7D6B" opacity="0.4"/>
+<rect x="60" y="90" width="240" height="90" rx="0" fill="#E3F2EE" stroke="#2E7D6B" stroke-width="1.2"/>
+<text x="180" y="107" font-size="11" font-weight="normal" fill="#2E7D6B" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">«executionEnvironment»</text>
+<text x="180" y="125" font-size="13" font-weight="bold" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Web browser</text>
+<rect x="80" y="135" width="200" height="36" rx="0" fill="#F3EFE6" stroke="#8C7A5B" stroke-width="1.2"/>
+<text x="180" y="150" font-size="11.5" font-weight="bold" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">React SPA</text>
+<text x="180" y="164" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">calls each service directly (ADR-005)</text>
+<polygon points="40,205 50,195 1200,195 1190,205" fill="#6B7B8C" opacity="0.25"/>
+<polygon points="1190,205 1200,195 1200,800 1190,810" fill="#6B7B8C" opacity="0.4"/>
+<rect x="40" y="205" width="1150" height="605" rx="0" fill="#EEF2F7" stroke="#6B7B8C" stroke-width="1.2"/>
+<text x="320" y="224" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">«executionEnvironment»</text>
+<text x="320" y="242" font-size="13" font-weight="bold" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Docker engine — project recruitment-platform</text>
+<text x="320" y="258" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">network recruitment-platform_default</text>
+<text x="320" y="274" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">every container: restart: unless-stopped · health check</text>
+<polygon points="880,222 888,214 1158,214 1150,222" fill="#2E7D6B" opacity="0.25"/>
+<polygon points="1150,222 1158,214 1158,334 1150,342" fill="#2E7D6B" opacity="0.4"/>
+<rect x="880" y="222" width="270" height="120" rx="0" fill="#E3F2EE" stroke="#2E7D6B" stroke-width="1.2"/>
+<text x="1015.0" y="238" font-size="11" font-weight="normal" fill="#2E7D6B" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">«container»</text>
+<text x="1015.0" y="254" font-size="13" font-weight="bold" fill="#123" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">frontend</text>
+<text x="1015.0" y="269" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">nginx 1.27, host port 5173 → 80</text>
+<rect x="894" y="278" width="242" height="54" rx="0" fill="#F3EFE6" stroke="#8C7A5B" stroke-width="1.2"/>
+<text x="1015.0" y="293" font-size="11" font-weight="normal" fill="#8C7A5B" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">«artifact»</text>
+<text x="1015.0" y="308" font-size="11.5" font-weight="bold" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">dist/ (static files)</text>
+<text x="1015.0" y="322" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">built by Vite in the image</text>
+<path d="M300,120 L1015,120 L1015,214" fill="none" stroke="#5A6570" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="650" y="113" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">HTTP :5173 (page load)</text>
+<polygon points="90,380 98,372 368,372 360,380" fill="#2E7D6B" opacity="0.25"/>
+<polygon points="360,380 368,372 368,492 360,500" fill="#2E7D6B" opacity="0.4"/>
+<rect x="90" y="380" width="270" height="120" rx="0" fill="#E3F2EE" stroke="#2E7D6B" stroke-width="1.2"/>
+<text x="225.0" y="396" font-size="11" font-weight="normal" fill="#2E7D6B" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">«container»</text>
+<text x="225.0" y="412" font-size="13" font-weight="bold" fill="#123" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">auth-service</text>
+<text x="225.0" y="427" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">port 8081</text>
+<rect x="104" y="436" width="242" height="54" rx="0" fill="#F3EFE6" stroke="#8C7A5B" stroke-width="1.2"/>
+<text x="225.0" y="451" font-size="11" font-weight="normal" fill="#8C7A5B" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">«artifact»</text>
+<text x="225.0" y="466" font-size="11.5" font-weight="bold" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">auth-service.jar</text>
+<text x="225.0" y="480" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Java 21 JRE, /actuator/health</text>
+<polygon points="480,380 488,372 758,372 750,380" fill="#2E7D6B" opacity="0.25"/>
+<polygon points="750,380 758,372 758,492 750,500" fill="#2E7D6B" opacity="0.4"/>
+<rect x="480" y="380" width="270" height="120" rx="0" fill="#E3F2EE" stroke="#2E7D6B" stroke-width="1.2"/>
+<text x="615.0" y="396" font-size="11" font-weight="normal" fill="#2E7D6B" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">«container»</text>
+<text x="615.0" y="412" font-size="13" font-weight="bold" fill="#123" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">application-service</text>
+<text x="615.0" y="427" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">port 8083</text>
+<rect x="494" y="436" width="242" height="54" rx="0" fill="#F3EFE6" stroke="#8C7A5B" stroke-width="1.2"/>
+<text x="615.0" y="451" font-size="11" font-weight="normal" fill="#8C7A5B" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">«artifact»</text>
+<text x="615.0" y="466" font-size="11.5" font-weight="bold" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">application-service.jar</text>
+<text x="615.0" y="480" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Java 21 JRE, /actuator/health</text>
+<polygon points="870,380 878,372 1148,372 1140,380" fill="#2E7D6B" opacity="0.25"/>
+<polygon points="1140,380 1148,372 1148,492 1140,500" fill="#2E7D6B" opacity="0.4"/>
+<rect x="870" y="380" width="270" height="120" rx="0" fill="#E3F2EE" stroke="#2E7D6B" stroke-width="1.2"/>
+<text x="1005.0" y="396" font-size="11" font-weight="normal" fill="#2E7D6B" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">«container»</text>
+<text x="1005.0" y="412" font-size="13" font-weight="bold" fill="#123" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">candidate-service</text>
+<text x="1005.0" y="427" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">port 8082</text>
+<rect x="884" y="436" width="242" height="54" rx="0" fill="#F3EFE6" stroke="#8C7A5B" stroke-width="1.2"/>
+<text x="1005.0" y="451" font-size="11" font-weight="normal" fill="#8C7A5B" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">«artifact»</text>
+<text x="1005.0" y="466" font-size="11.5" font-weight="bold" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">candidate-service.jar</text>
+<text x="1005.0" y="480" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Java 21 JRE, /actuator/health</text>
+<path d="M180,171 L180,355 L225,355 L225,378" fill="none" stroke="#5A6570" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="231" y="370" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">HTTP/JSON :8081</text>
+<path d="M180,171 L180,355 L615,355 L615,378" fill="none" stroke="#5A6570" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="621" y="370" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">HTTP/JSON :8083</text>
+<path d="M180,171 L180,355 L1005,355 L1005,378" fill="none" stroke="#5A6570" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="1011" y="370" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">HTTP/JSON :8082</text>
+<line x1="750" y1="425" x2="870" y2="425" stroke="#5A6570" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="810" y="418" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">HTTP/JSON</text>
+<text x="810" y="440" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">1.5 s timeout</text>
+<line x1="870" y1="470" x2="750" y2="470" stroke="#5A6570" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="810" y="485" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">assignment check</text>
+<line x1="480" y1="437" x2="360" y2="437" stroke="#5A6570" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="420" y="430" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">HTTP/JSON</text>
+<text x="420" y="452" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">1.5 s timeout</text>
+<polygon points="60,590 68,582 258,582 250,590" fill="#2E7D6B" opacity="0.25"/>
+<polygon points="250,590 258,582 258,702 250,710" fill="#2E7D6B" opacity="0.4"/>
+<rect x="60" y="590" width="190" height="120" rx="0" fill="#E3F2EE" stroke="#2E7D6B" stroke-width="1.2"/>
+<text x="155.0" y="606" font-size="11" font-weight="normal" fill="#2E7D6B" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">«container»</text>
+<text x="155.0" y="622" font-size="13" font-weight="bold" fill="#123" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">auth-db</text>
+<text x="155.0" y="637" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">MySQL, host 3307</text>
+<rect x="74" y="646" width="162" height="54" rx="0" fill="#F3EFE6" stroke="#8C7A5B" stroke-width="1.2"/>
+<text x="155.0" y="661" font-size="11" font-weight="normal" fill="#8C7A5B" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">«artifact»</text>
+<text x="155.0" y="676" font-size="11.5" font-weight="bold" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">auth_db</text>
+<text x="155.0" y="690" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">volume auth_data</text>
+<polygon points="270,590 278,582 468,582 460,590" fill="#2E7D6B" opacity="0.25"/>
+<polygon points="460,590 468,582 468,702 460,710" fill="#2E7D6B" opacity="0.4"/>
+<rect x="270" y="590" width="190" height="120" rx="0" fill="#E3F2EE" stroke="#2E7D6B" stroke-width="1.2"/>
+<text x="365.0" y="606" font-size="11" font-weight="normal" fill="#2E7D6B" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">«container»</text>
+<text x="365.0" y="622" font-size="13" font-weight="bold" fill="#123" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">openldap</text>
+<text x="365.0" y="637" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">OpenLDAP 2.6, host 1389</text>
+<rect x="284" y="646" width="162" height="54" rx="0" fill="#F3EFE6" stroke="#8C7A5B" stroke-width="1.2"/>
+<text x="365.0" y="661" font-size="11" font-weight="normal" fill="#8C7A5B" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">«artifact»</text>
+<text x="365.0" y="676" font-size="11.5" font-weight="bold" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">company directory</text>
+<text x="365.0" y="690" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">volume openldap_data</text>
+<polygon points="480,590 488,582 678,582 670,590" fill="#2E7D6B" opacity="0.25"/>
+<polygon points="670,590 678,582 678,702 670,710" fill="#2E7D6B" opacity="0.4"/>
+<rect x="480" y="590" width="190" height="120" rx="0" fill="#E3F2EE" stroke="#2E7D6B" stroke-width="1.2"/>
+<text x="575.0" y="606" font-size="11" font-weight="normal" fill="#2E7D6B" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">«container»</text>
+<text x="575.0" y="622" font-size="13" font-weight="bold" fill="#123" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">application-db</text>
+<text x="575.0" y="637" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">MySQL, host 3309</text>
+<rect x="494" y="646" width="162" height="54" rx="0" fill="#F3EFE6" stroke="#8C7A5B" stroke-width="1.2"/>
+<text x="575.0" y="661" font-size="11" font-weight="normal" fill="#8C7A5B" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">«artifact»</text>
+<text x="575.0" y="676" font-size="11.5" font-weight="bold" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">application_db</text>
+<text x="575.0" y="690" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">volume application_data</text>
+<polygon points="690,590 698,582 888,582 880,590" fill="#2E7D6B" opacity="0.25"/>
+<polygon points="880,590 888,582 888,702 880,710" fill="#2E7D6B" opacity="0.4"/>
+<rect x="690" y="590" width="190" height="120" rx="0" fill="#E3F2EE" stroke="#2E7D6B" stroke-width="1.2"/>
+<text x="785.0" y="606" font-size="11" font-weight="normal" fill="#2E7D6B" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">«container»</text>
+<text x="785.0" y="622" font-size="13" font-weight="bold" fill="#123" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">candidate-db</text>
+<text x="785.0" y="637" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">MySQL, host 3308</text>
+<rect x="704" y="646" width="162" height="54" rx="0" fill="#F3EFE6" stroke="#8C7A5B" stroke-width="1.2"/>
+<text x="785.0" y="661" font-size="11" font-weight="normal" fill="#8C7A5B" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">«artifact»</text>
+<text x="785.0" y="676" font-size="11.5" font-weight="bold" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">candidate_db</text>
+<text x="785.0" y="690" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">volume candidate_data</text>
+<rect x="910" y="600" width="220" height="100" rx="0" fill="#F3EFE6" stroke="#8C7A5B" stroke-width="1.2"/>
+<text x="1020" y="618" font-size="11" font-weight="normal" fill="#8C7A5B" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">«volume»</text>
+<text x="1020" y="636" font-size="12" font-weight="bold" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">cv_uploads</text>
+<text x="1020" y="652" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">mounted at /app/uploads</text>
+<text x="1020" y="667" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">CV files (ADR-006, ADR-011)</text>
+<line x1="155" y1="500" x2="155" y2="588" stroke="#5A6570" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="160" y="545" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">JDBC</text>
+<path d="M300,500 L300,540 L365,540 L365,588" fill="none" stroke="#5A6570" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="370" y="560" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">LDAP bind</text>
+<line x1="575" y1="500" x2="575" y2="588" stroke="#5A6570" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="580" y="545" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">JDBC</text>
+<path d="M935,500 L935,545 L785,545 L785,588" fill="none" stroke="#5A6570" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="790" y="565" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">JDBC</text>
+<line x1="1060" y1="500" x2="1060" y2="598" stroke="#5A6570" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="1066" y="545" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">file system</text>
+<rect x="60" y="725" width="560" height="72" rx="0" fill="white" stroke="#B8C0CA" stroke-width="1.2"/>
+<text x="72" y="743" font-size="11" font-weight="bold" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Notation</text>
+<polygon points="74,755 78,751 100,751 96,755" fill="#2E7D6B" opacity="0.25"/>
+<polygon points="96,755 100,751 100,765 96,769" fill="#2E7D6B" opacity="0.4"/>
+<rect x="74" y="755" width="22" height="14" rx="0" fill="#E3F2EE" stroke="#2E7D6B" stroke-width="1.2"/>
+<text x="104" y="766" font-size="11" font-weight="normal" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Container or execution environment (3D node)</text>
+<rect x="74" y="777" width="22" height="14" rx="0" fill="#F3EFE6" stroke="#8C7A5B" stroke-width="1.2"/>
+<text x="104" y="788" font-size="11" font-weight="normal" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Artifact or named volume deployed in it</text>
+<line x1="360" y1="762" x2="390" y2="762" stroke="#5A6570" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="398" y="766" font-size="11" font-weight="normal" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Communication path (label = protocol)</text>
+<text x="360" y="788" font-size="11" font-weight="normal" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Docker restarts a container whose main process exits</text>
+<text x="690" y="745" font-size="12" font-weight="bold" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">One command: docker compose up --build</text>
+<text x="690" y="763" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Service-to-service calls use container names; the browser</text>
+<text x="690" y="777" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">uses the published ports on localhost. JWT_SECRET comes</text>
+<text x="690" y="791" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">from .env and is the same in all three services.</text></svg>

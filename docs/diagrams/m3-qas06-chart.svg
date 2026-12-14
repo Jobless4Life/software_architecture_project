@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430"><rect width="100%" height="100%" fill="white"/><defs><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#5A6570"/></marker>
+<marker id="arrs" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M10,0 L0,4 L10,8 z" fill="#5A6570"/></marker></defs><text x="40" y="30" font-size="13" font-weight="bold" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">QAS-06: 95th percentile upload acknowledgement, 50 concurrent HR users, 200 uploads per run</text>
+<line x1="90" y1="340.0" x2="850" y2="340.0" stroke="#E3E6EA" stroke-width="1"/>
+<text x="82" y="344.0" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="end" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">0.0 s</text>
+<line x1="90" y1="286.15384615384613" x2="850" y2="286.15384615384613" stroke="#E3E6EA" stroke-width="1"/>
+<text x="82" y="290.15384615384613" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="end" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">0.5 s</text>
+<line x1="90" y1="232.30769230769232" x2="850" y2="232.30769230769232" stroke="#E3E6EA" stroke-width="1"/>
+<text x="82" y="236.30769230769232" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="end" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">1.0 s</text>
+<line x1="90" y1="178.46153846153848" x2="850" y2="178.46153846153848" stroke="#E3E6EA" stroke-width="1"/>
+<text x="82" y="182.46153846153848" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="end" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">1.5 s</text>
+<line x1="90" y1="124.61538461538461" x2="850" y2="124.61538461538461" stroke="#E3E6EA" stroke-width="1"/>
+<text x="82" y="128.6153846153846" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="end" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">2.0 s</text>
+<line x1="90" y1="70.76923076923077" x2="850" y2="70.76923076923077" stroke="#E3E6EA" stroke-width="1"/>
+<text x="82" y="74.76923076923077" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="end" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">2.5 s</text>
+<line x1="90" y1="124.61538461538461" x2="850" y2="124.61538461538461" stroke="#191919" stroke-width="1.4" stroke-dasharray="6,4"/>
+<text x="850" y="118.61538461538461" font-size="11" font-weight="bold" fill="#1a1a1a" text-anchor="end" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">target 2.0 s</text>
+<path d="M156.66666666666669,340.0 L156.66666666666669,90.42113888615384 Q156.66666666666669,86.42113888615384 160.66666666666669,86.42113888615384 L208.66666666666669,86.42113888615384 Q212.66666666666669,86.42113888615384 212.66666666666669,90.42113888615384 L212.66666666666669,340.0 Z" fill="#d97a2b"/>
+<text x="184.66666666666669" y="80.42113888615384" font-size="11" font-weight="bold" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">2.35 s</text>
+<text x="184.66666666666669" y="356.0" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">182/200 ok</text>
+<path d="M220.66666666666669,340.0 L220.66666666666669,223.35734433769233 Q220.66666666666669,219.35734433769233 224.66666666666669,219.35734433769233 L272.6666666666667,219.35734433769233 Q276.6666666666667,219.35734433769233 276.6666666666667,223.35734433769233 L276.6666666666667,340.0 Z" fill="#257de0"/>
+<text x="248.66666666666669" y="213.35734433769233" font-size="11" font-weight="bold" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">1.12 s</text>
+<text x="248.66666666666669" y="356.0" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">200/200 ok</text>
+<text x="216.66666666666669" y="374.0" font-size="11" font-weight="normal" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Run 1 (cold JVM, fresh tags)</text>
+<path d="M410.00000000000006,340.0 L410.00000000000006,195.17099667538463 Q410.00000000000006,191.17099667538463 414.00000000000006,191.17099667538463 L462.00000000000006,191.17099667538463 Q466.00000000000006,191.17099667538463 466.00000000000006,195.17099667538463 L466.00000000000006,340.0 Z" fill="#d97a2b"/>
+<text x="438.00000000000006" y="185.17099667538463" font-size="11" font-weight="bold" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">1.38 s</text>
+<text x="438.00000000000006" y="356.0" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">200/200 ok</text>
+<path d="M474.00000000000006,340.0 L474.00000000000006,246.43296914769232 Q474.00000000000006,242.43296914769232 478.00000000000006,242.43296914769232 L526.0,242.43296914769232 Q530.0,242.43296914769232 530.0,246.43296914769232 L530.0,340.0 Z" fill="#257de0"/>
+<text x="502.00000000000006" y="236.43296914769232" font-size="11" font-weight="bold" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">0.91 s</text>
+<text x="502.00000000000006" y="356.0" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">200/200 ok</text>
+<text x="470.00000000000006" y="374.0" font-size="11" font-weight="normal" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Run 2</text>
+<path d="M663.3333333333334,340.0 L663.3333333333334,189.73553379692314 Q663.3333333333334,185.73553379692314 667.3333333333334,185.73553379692314 L715.3333333333334,185.73553379692314 Q719.3333333333334,185.73553379692314 719.3333333333334,189.73553379692314 L719.3333333333334,340.0 Z" fill="#d97a2b"/>
+<text x="691.3333333333334" y="179.73553379692314" font-size="11" font-weight="bold" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">1.43 s</text>
+<text x="691.3333333333334" y="356.0" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">200/200 ok</text>
+<path d="M727.3333333333334,340.0 L727.3333333333334,243.79142192307694 Q727.3333333333334,239.79142192307694 731.3333333333334,239.79142192307694 L779.3333333333334,239.79142192307694 Q783.3333333333334,239.79142192307694 783.3333333333334,243.79142192307694 L783.3333333333334,340.0 Z" fill="#257de0"/>
+<text x="755.3333333333334" y="233.79142192307694" font-size="11" font-weight="bold" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">0.93 s</text>
+<text x="755.3333333333334" y="356.0" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">200/200 ok</text>
+<text x="723.3333333333334" y="374.0" font-size="11" font-weight="normal" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Run 3</text>
+<line x1="90" y1="340.0" x2="850" y2="340.0" stroke="#191919" stroke-width="1"/>
+<rect x="90" y="385" width="14" height="14" rx="0" fill="#d97a2b" stroke="none" stroke-width="1.2"/>
+<text x="110" y="397" font-size="11" font-weight="normal" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Before: parse inside the upload request (Milestone 2 design)</text>
+<rect x="490" y="385" width="14" height="14" rx="0" fill="#257de0" stroke="none" stroke-width="1.2"/>
+<text x="510" y="397" font-size="11" font-weight="normal" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">After: store, answer, parse in background (ADR-011)</text>
+<text x="90" y="420" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Source: k6 summaries in docs/evidence/qas06-*.json. Half the uploads are a 194 KB CV, half a 3.8 MB CV.</text></svg>

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="604" viewBox="0 0 1240 604"><rect width="100%" height="100%" fill="white"/><defs><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#5A6570"/></marker>
+<marker id="arrs" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M10,0 L0,4 L10,8 z" fill="#5A6570"/></marker></defs><text x="30" y="32" font-size="14" font-weight="bold" fill="#1F3864" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Utility tree — scenarios ranked by (business value, architectural impact); status from Milestone 3 evidence</text>
+<rect x="20" y="253.0" width="110" height="48" rx="6" fill="#1F3864" stroke="#1F3864" stroke-width="1.2"/>
+<text x="75" y="282.0" font-size="15" font-weight="bold" fill="white" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Utility</text>
+<path d="M130,277.0 C160,277.0 160,153.0 190,153.0" fill="none" stroke="#5A6570" stroke-width="1.4"/>
+<rect x="190" y="133.0" width="150" height="40" rx="5" fill="#E8EDF5" stroke="#1F3864" stroke-width="1.2"/>
+<text x="265" y="158.0" font-size="13" font-weight="bold" fill="#1F3864" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Security</text>
+<path d="M340,153.0 C365,153.0 365,91.0 390,91.0" fill="none" stroke="#5A6570" stroke-width="1.4"/>
+<rect x="390" y="73.0" width="170" height="36" rx="4" fill="white" stroke="#8892A0" stroke-width="1.2"/>
+<text x="475" y="96.0" font-size="12" font-weight="normal" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Access control</text>
+<line x1="560" y1="91.0" x2="590" y2="91.0" stroke="#5A6570" stroke-width="1.4"/>
+<rect x="590" y="67.0" width="440" height="48" rx="4" fill="#E6F2EA" stroke="#2F7D4A" stroke-width="1.2"/>
+<text x="602" y="86.0" font-size="12.5" font-weight="bold" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">QAS-03</text>
+<text x="662" y="86.0" font-size="12" font-weight="bold" fill="#1F3864" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">(H, H)</text>
+<text x="602" y="105.0" font-size="11.5" font-weight="normal" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Unassigned interviewer refused on every route</text>
+<rect x="1045" y="73.0" width="170" height="36" rx="18" fill="#E6F2EA" stroke="#2F7D4A" stroke-width="1.2"/>
+<text x="1130" y="90.0" font-size="11.5" font-weight="bold" fill="#2F7D4A" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Met</text>
+<text x="1130" y="103.0" font-size="11" font-weight="normal" fill="#333" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">9 of 9 refused</text>
+<path d="M340,153.0 C365,153.0 365,153.0 390,153.0" fill="none" stroke="#5A6570" stroke-width="1.4"/>
+<rect x="390" y="135.0" width="170" height="36" rx="4" fill="white" stroke="#8892A0" stroke-width="1.2"/>
+<text x="475" y="158.0" font-size="12" font-weight="normal" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Authentication</text>
+<line x1="560" y1="153.0" x2="590" y2="153.0" stroke="#5A6570" stroke-width="1.4"/>
+<rect x="590" y="129.0" width="440" height="48" rx="4" fill="#E6F2EA" stroke="#2F7D4A" stroke-width="1.2"/>
+<text x="602" y="148.0" font-size="12.5" font-weight="bold" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">QAS-02</text>
+<text x="662" y="148.0" font-size="12" font-weight="bold" fill="#1F3864" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">(H, H)</text>
+<text x="602" y="167.0" font-size="11.5" font-weight="normal" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Lock after 5 failed logins in 10 min</text>
+<rect x="1045" y="135.0" width="170" height="36" rx="18" fill="#E6F2EA" stroke="#2F7D4A" stroke-width="1.2"/>
+<text x="1130" y="152.0" font-size="11.5" font-weight="bold" fill="#2F7D4A" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Met</text>
+<text x="1130" y="165.0" font-size="11" font-weight="normal" fill="#333" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">5th failure locks</text>
+<path d="M340,153.0 C365,153.0 365,215.0 390,215.0" fill="none" stroke="#5A6570" stroke-width="1.4"/>
+<rect x="390" y="197.0" width="170" height="36" rx="4" fill="white" stroke="#8892A0" stroke-width="1.2"/>
+<text x="475" y="220.0" font-size="12" font-weight="normal" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">File safety</text>
+<line x1="560" y1="215.0" x2="590" y2="215.0" stroke="#5A6570" stroke-width="1.4"/>
+<rect x="590" y="191.0" width="440" height="48" rx="4" fill="#E6F2EA" stroke="#2F7D4A" stroke-width="1.2"/>
+<text x="602" y="210.0" font-size="12.5" font-weight="bold" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">QAS-01</text>
+<text x="662" y="210.0" font-size="12" font-weight="bold" fill="#1F3864" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">(H, M)</text>
+<text x="602" y="229.0" font-size="11.5" font-weight="normal" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Bad or &gt;5 MB CV refused in 1 s, not stored</text>
+<rect x="1045" y="197.0" width="170" height="36" rx="18" fill="#E6F2EA" stroke="#2F7D4A" stroke-width="1.2"/>
+<text x="1130" y="214.0" font-size="11.5" font-weight="bold" fill="#2F7D4A" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Met</text>
+<text x="1130" y="227.0" font-size="11" font-weight="normal" fill="#333" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">400 in 15 ms</text>
+<path d="M130,277.0 C160,277.0 160,277.0 190,277.0" fill="none" stroke="#5A6570" stroke-width="1.4"/>
+<rect x="190" y="257.0" width="150" height="40" rx="5" fill="#E8EDF5" stroke="#1F3864" stroke-width="1.2"/>
+<text x="265" y="282.0" font-size="13" font-weight="bold" fill="#1F3864" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Consistency</text>
+<path d="M340,277.0 C365,277.0 365,277.0 390,277.0" fill="none" stroke="#5A6570" stroke-width="1.4"/>
+<rect x="390" y="259.0" width="170" height="36" rx="4" fill="white" stroke="#8892A0" stroke-width="1.2"/>
+<text x="475" y="282.0" font-size="12" font-weight="normal" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Cross-service refs</text>
+<line x1="560" y1="277.0" x2="590" y2="277.0" stroke="#5A6570" stroke-width="1.4"/>
+<rect x="590" y="253.0" width="440" height="48" rx="4" fill="#E6F2EA" stroke="#2F7D4A" stroke-width="1.2"/>
+<text x="602" y="272.0" font-size="12.5" font-weight="bold" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">QAS-04</text>
+<text x="662" y="272.0" font-size="12" font-weight="bold" fill="#1F3864" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">(H, H)</text>
+<text x="602" y="291.0" font-size="11.5" font-weight="normal" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">No row saved for a bad candidate / interviewer</text>
+<rect x="1045" y="259.0" width="170" height="36" rx="18" fill="#E6F2EA" stroke="#2F7D4A" stroke-width="1.2"/>
+<text x="1130" y="276.0" font-size="11.5" font-weight="bold" fill="#2F7D4A" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Met</text>
+<text x="1130" y="289.0" font-size="11" font-weight="normal" fill="#333" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">crash on hire recovers</text>
+<path d="M130,277.0 C160,277.0 160,339.0 190,339.0" fill="none" stroke="#5A6570" stroke-width="1.4"/>
+<rect x="190" y="319.0" width="150" height="40" rx="5" fill="#E8EDF5" stroke="#1F3864" stroke-width="1.2"/>
+<text x="265" y="344.0" font-size="13" font-weight="bold" fill="#1F3864" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Availability</text>
+<path d="M340,339.0 C365,339.0 365,339.0 390,339.0" fill="none" stroke="#5A6570" stroke-width="1.4"/>
+<rect x="390" y="321.0" width="170" height="36" rx="4" fill="white" stroke="#8892A0" stroke-width="1.2"/>
+<text x="475" y="344.0" font-size="12" font-weight="normal" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Partial failure</text>
+<line x1="560" y1="339.0" x2="590" y2="339.0" stroke="#5A6570" stroke-width="1.4"/>
+<rect x="590" y="315.0" width="440" height="48" rx="4" fill="#E6F2EA" stroke="#2F7D4A" stroke-width="1.2"/>
+<text x="602" y="334.0" font-size="12.5" font-weight="bold" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">QAS-07</text>
+<text x="662" y="334.0" font-size="12" font-weight="bold" fill="#1F3864" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">(H, H)</text>
+<text x="602" y="353.0" font-size="11.5" font-weight="normal" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Fail in 2 s, recover in 30 s, others stay up</text>
+<rect x="1045" y="321.0" width="170" height="36" rx="18" fill="#E6F2EA" stroke="#2F7D4A" stroke-width="1.2"/>
+<text x="1130" y="338.0" font-size="11.5" font-weight="bold" fill="#2F7D4A" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Met</text>
+<text x="1130" y="351.0" font-size="11" font-weight="normal" fill="#333" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">≤ 1.52 s, ≤ 10.7 s</text>
+<path d="M130,277.0 C160,277.0 160,401.0 190,401.0" fill="none" stroke="#5A6570" stroke-width="1.4"/>
+<rect x="190" y="381.0" width="150" height="40" rx="5" fill="#E8EDF5" stroke="#1F3864" stroke-width="1.2"/>
+<text x="265" y="406.0" font-size="13" font-weight="bold" fill="#1F3864" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Performance</text>
+<path d="M340,401.0 C365,401.0 365,401.0 390,401.0" fill="none" stroke="#5A6570" stroke-width="1.4"/>
+<rect x="390" y="383.0" width="170" height="36" rx="4" fill="white" stroke="#8892A0" stroke-width="1.2"/>
+<text x="475" y="406.0" font-size="12" font-weight="normal" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Upload under load</text>
+<line x1="560" y1="401.0" x2="590" y2="401.0" stroke="#5A6570" stroke-width="1.4"/>
+<rect x="590" y="377.0" width="440" height="48" rx="4" fill="#E6F2EA" stroke="#2F7D4A" stroke-width="1.2"/>
+<text x="602" y="396.0" font-size="12.5" font-weight="bold" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">QAS-06</text>
+<text x="662" y="396.0" font-size="12" font-weight="bold" fill="#1F3864" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">(H, M)</text>
+<text x="602" y="415.0" font-size="11.5" font-weight="normal" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">50 uploads: p95 &lt; 2 s, parsed &lt; 30 s</text>
+<rect x="1045" y="383.0" width="170" height="36" rx="18" fill="#E6F2EA" stroke="#2F7D4A" stroke-width="1.2"/>
+<text x="1130" y="400.0" font-size="11.5" font-weight="bold" fill="#2F7D4A" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Met</text>
+<text x="1130" y="413.0" font-size="11" font-weight="normal" fill="#333" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">p95 ≤ 1.12 s</text>
+<path d="M130,277.0 C160,277.0 160,463.0 190,463.0" fill="none" stroke="#5A6570" stroke-width="1.4"/>
+<rect x="190" y="443.0" width="150" height="40" rx="5" fill="#E8EDF5" stroke="#1F3864" stroke-width="1.2"/>
+<text x="265" y="468.0" font-size="13" font-weight="bold" fill="#1F3864" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Modifiability</text>
+<path d="M340,463.0 C365,463.0 365,463.0 390,463.0" fill="none" stroke="#5A6570" stroke-width="1.4"/>
+<rect x="390" y="445.0" width="170" height="36" rx="4" fill="white" stroke="#8892A0" stroke-width="1.2"/>
+<text x="475" y="468.0" font-size="12" font-weight="normal" fill="#1a1a1a" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">New service</text>
+<line x1="560" y1="463.0" x2="590" y2="463.0" stroke="#5A6570" stroke-width="1.4"/>
+<rect x="590" y="439.0" width="440" height="48" rx="4" fill="#EEF0F3" stroke="#6B7480" stroke-width="1.2"/>
+<text x="602" y="458.0" font-size="12.5" font-weight="bold" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">QAS-05</text>
+<text x="662" y="458.0" font-size="12" font-weight="bold" fill="#1F3864" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">(M, H)</text>
+<text x="602" y="477.0" font-size="11.5" font-weight="normal" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Add notifications in ≤ 3 person-days</text>
+<rect x="1045" y="445.0" width="170" height="36" rx="18" fill="#EEF0F3" stroke="#6B7480" stroke-width="1.2"/>
+<text x="1130" y="462.0" font-size="11.5" font-weight="bold" fill="#6B7480" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Not tested</text>
+<text x="1130" y="475.0" font-size="11" font-weight="normal" fill="#333" text-anchor="middle" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">estimate only</text>
+<text x="30" y="524" font-size="12" font-weight="bold" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Legend</text>
+<rect x="100" y="511" width="26" height="16" rx="3" fill="#E6F2EA" stroke="#2F7D4A" stroke-width="1.2"/>
+<text x="134" y="524" font-size="11" font-weight="normal" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Met (measure met in M3)</text>
+<rect x="340" y="511" width="26" height="16" rx="3" fill="#FFF4DD" stroke="#B7791F" stroke-width="1.2"/>
+<text x="374" y="524" font-size="11" font-weight="normal" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Partly met (measure holds except a case)</text>
+<rect x="640" y="511" width="26" height="16" rx="3" fill="#EEF0F3" stroke="#6B7480" stroke-width="1.2"/>
+<text x="674" y="524" font-size="11" font-weight="normal" fill="#1a1a1a" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">Not tested (no measurement)</text>
+<text x="30" y="550" font-size="11" font-weight="normal" fill="#5A6570" text-anchor="start" style="font-family:Carlito,Calibri,'Segoe UI',Arial,sans-serif">(H, H) = high business value, high architectural impact. Scenario text is shortened; full scenarios are in Milestone 1, section 5.</text></svg>

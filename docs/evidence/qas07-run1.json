@@ -1,0 +1,53 @@
+{
+  "measuredAt": "2026-12-07T17:49:18.018Z",
+  "results": [
+    {
+      "fault": "1. candidate-service crashes (SIGKILL)",
+      "recoveredSeconds": 10.3,
+      "dependentRequests": 18,
+      "acceptedAfterDependencyAnswered": 1,
+      "dependentStatuses": [
+        502
+      ],
+      "dependentMaxMs": 63,
+      "dependentMedianMs": 31,
+      "independentRequests": 132,
+      "independentFailures": 0,
+      "independentMaxMs": 100
+    },
+    {
+      "fault": "2. candidate-db (MySQL) crashes (SIGKILL)",
+      "recoveredSeconds": 2.5,
+      "dependentRequests": 1,
+      "acceptedAfterDependencyAnswered": 0,
+      "dependentStatuses": [
+        502
+      ],
+      "dependentMaxMs": 1517,
+      "dependentMedianMs": 1517,
+      "independentRequests": 45,
+      "independentFailures": 0,
+      "independentMaxMs": 21
+    },
+    {
+      "fault": "3. candidate-service stalls for 10 s (docker pause)",
+      "recoveredSeconds": 10.2,
+      "dependentRequests": 3,
+      "acceptedAfterDependencyAnswered": 1,
+      "dependentStatuses": [
+        502
+      ],
+      "dependentMaxMs": 1515,
+      "dependentMedianMs": 1515,
+      "independentRequests": 144,
+      "independentFailures": 0,
+      "independentMaxMs": 66
+    }
+  ],
+  "restarts": {
+    "candidateServiceAfterCrash": 1,
+    "candidateServiceDuringDbCrash": 0,
+    "candidateDbAfterCrash": 1
+  },
+  "applicationsSavedForProbeCandidateDuringOutages": 0
+}
