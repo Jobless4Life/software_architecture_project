@@ -4,13 +4,13 @@ Internal hiring workspace for Jobless4Life. Staff sign in as Admin, HR, or Inter
 
 Course: CSE4203 Principles of Software Architecture.
 
-## Documents
+## Milestones
 
-- [Project idea](Documents/Project_Idea_Recruitment_Platform.pdf)
-- [Milestone 1](Documents/Jobless4Life_RecruitmentPlatform.pdf): requirements and quality attribute scenarios
-- [Milestone 2](Documents/Jobless4Life_RecruitmentPlatform_Milestone2.pdf): software architecture document
-- [Milestone 3](Documents/Jobless4Life_RecruitmentPlatform_Milestone3.pdf): architectural prototype, quality evidence, conformance, ADR-009 to ADR-012
-- [Milestone 4](Documents/Jobless4Life_RecruitmentPlatform_Milestone4.pdf): ATAM-style evaluation, technical debt, evolution scenario
+- [Project idea](Milestones/Project_Idea_Recruitment_Platform.pdf)
+- [Milestone 1](Milestones/Jobless4Life_RecruitmentPlatform.pdf): requirements and quality attribute scenarios
+- [Milestone 2](Milestones/Jobless4Life_RecruitmentPlatform_Milestone2.pdf): software architecture document
+- [Milestone 3](Milestones/Jobless4Life_RecruitmentPlatform_Milestone3.pdf): architectural prototype, quality evidence, conformance, ADR-009 to ADR-012
+- [Milestone 4](Milestones/Jobless4Life_RecruitmentPlatform_Milestone4.pdf): ATAM-style evaluation, technical debt, evolution scenario
 
 ## Architecture
 
@@ -148,7 +148,7 @@ scripts/               end-to-end, fault-injection and load-test scripts
 postman/               API collection and environment
 samples/cv/            sample CVs
 docs/                  diagrams/ (SVG) and evidence/ (raw test results)
-Documents/             project idea and milestone reports (PDF)
+Milestones/            project idea and milestone reports (PDF)
 Diagram source files/  C4 diagram source (draw.io)
 ```
 
